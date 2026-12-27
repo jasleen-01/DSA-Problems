@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/itsjasleen/DSA-Problems/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/itsjasleen/DSA-Problems/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/itsjasleen/DSA-Problems/tree/master/0063-unique-paths-ii) |
+| [0073-set-matrix-zeroes](https://github.com/jasleen-01/DSA-Problems/tree/master/0073-set-matrix-zeroes) |
 | [0090-subsets-ii](https://github.com/itsjasleen/DSA-Problems/tree/master/0090-subsets-ii) |
 | [0120-triangle](https://github.com/itsjasleen/DSA-Problems/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/itsjasleen/DSA-Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/jasleen-01/DSA-Problems/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/itsjasleen/DSA-Problems/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/itsjasleen/DSA-Problems/tree/master/0139-word-break) |
 | [0721-accounts-merge](https://github.com/itsjasleen/DSA-Problems/tree/master/0721-accounts-merge) |
@@ -133,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/itsjasleen/DSA-Problems/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/itsjasleen/DSA-Problems/tree/master/0063-unique-paths-ii) |
+| [0073-set-matrix-zeroes](https://github.com/jasleen-01/DSA-Problems/tree/master/0073-set-matrix-zeroes) |
 | [0778-swim-in-rising-water](https://github.com/itsjasleen/DSA-Problems/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/itsjasleen/DSA-Problems/tree/master/0827-making-a-large-island) |
 | [0931-minimum-falling-path-sum](https://github.com/itsjasleen/DSA-Problems/tree/master/0931-minimum-falling-path-sum) |
