@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/jasleen-01/DSA-Problems/tree/master/0031-next-permutation) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/itsjasleen/DSA-Problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0048-rotate-image](https://github.com/jasleen-01/DSA-Problems/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/itsjasleen/DSA-Problems/tree/master/0054-spiral-matrix) |
@@ -295,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/jasleen-01/DSA-Problems/tree/master/0031-next-permutation) |
 | [0189-rotate-array](https://github.com/itsjasleen/DSA-Problems/tree/master/0189-rotate-array) |
 | [0455-assign-cookies](https://github.com/itsjasleen/DSA-Problems/tree/master/0455-assign-cookies) |
 | [1048-longest-string-chain](https://github.com/itsjasleen/DSA-Problems/tree/master/1048-longest-string-chain) |
